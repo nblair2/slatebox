@@ -94,6 +94,8 @@ in with the user name and password. The server picks the domain from the address
 to. Its certificate is for `imap.topgen.info`.
 Mail to an unknown user of a mail domain lands in the catch all. It is one mbox file for every
 domain, `/var/lib/topgen/vmail/DFLT`.
+A message can be up to 50 MB, attachments included. The catch all holds up to 1 GB, then mail to
+unknown users is refused.
 
 ## Certificates
 
