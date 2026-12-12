@@ -1,3 +1,9 @@
+# [2026.12.12.1](https://github.com/nblair2/slatebox/compare/v2026.11.18.1...v2026.12.12.1) - 2026-12-12
+
+### 🚀 Features
+
+- _(vmail)_ raise the mailbox and message size limits (#20) [_(20010245)_](https://github.com/nblair2/slatebox/commit/200102456e113e579bf18e233bae6b9436e278bc)
+
 # [2026.11.18.1](https://github.com/nblair2/slatebox/compare/v2026.11.17.2...v2026.11.18.1) - 2026-11-18
 
 ### 📚 Documentation
