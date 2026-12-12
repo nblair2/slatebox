@@ -210,7 +210,7 @@ cat > $VMAIL_CFGDIR/main.cf <<- EOT
 	message_size_limit = 52428800
 	# 1 GB per local mbox in /var/spool/mail
 	mailbox_size_limit = 1073741824
-	# 1 GB for the catch all DFLT mbox
+	# 1 GB per virtual mailbox file (a Maildir message or the whole DFLT mbox)
 	virtual_mailbox_limit = 1073741824
 
 	# virtual multi-domain mailserver setup:
