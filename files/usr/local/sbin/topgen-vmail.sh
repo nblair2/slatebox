@@ -205,6 +205,14 @@ cat > $VMAIL_CFGDIR/main.cf <<- EOT
 	# level 0 defaults and smtpd refuses to start (no relay restrictions):
 	compatibility_level = 2
 
+	# size limits, in bytes: a message (attachments included) up to 50 MB,
+	# a mailbox file up to 1 GB. The mailbox limits must not be smaller than
+	# message_size_limit. Maildir accounts keep one file per message, so the
+	# 1 GB mostly caps the catch-all DFLT mbox.
+	message_size_limit = 52428800
+	mailbox_size_limit = 1073741824
+	virtual_mailbox_limit = 1073741824
+
 	# virtual multi-domain mailserver setup:
 	#
 	virtual_mailbox_domains = $VMAIL_CFGDIR/pf_virt_dom
